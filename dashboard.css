@@ -1,0 +1,190 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  background: #f5efe6; /* light coffee */
+  padding: 20px;
+  color: #3e2f25;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 28px;
+  color: #4b3621;
+}
+
+.header p {
+  color: #7b5e57;
+}
+
+/* ===== SUMMARY ===== */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: #fffaf3;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #8b6f47;
+}
+
+.amount {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 8px 0;
+  color: #3e2f25;
+}
+
+.green {
+  color: #6b8e23;
+}
+
+/* ===== TRANSACTIONS ===== */
+.transactions {
+  background: #fffaf3;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+.transactions h2 {
+  margin-bottom: 10px;
+}
+
+.transactions ul {
+  list-style: none;
+}
+
+/* ===== LIST ITEM ===== */
+.transactions li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3e8dc;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.transactions li:hover {
+  background: #eadbc8;
+}
+
+.transactions span {
+  font-weight: bold;
+  color: #5a3e2b;
+}
+
+/* ===== BUTTONS ===== */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-btn {
+  background: #a67c52; /* coffee brown */
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit-btn:hover {
+  background: #8b5e3c;
+}
+
+.delete-btn {
+  background: #c97b63;
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #a65a45;
+}
+
+/* ===== ADD EXPENSE ===== */
+.add-expense {
+  background: #fffaf3;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.add-expense h2 {
+  margin-bottom: 10px;
+}
+
+.add-expense input,
+.add-expense select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  border: 1px solid #d6c2a8;
+  outline: none;
+}
+
+.add-expense input:focus,
+.add-expense select:focus {
+  border-color: #a67c52;
+}
+
+/* ===== ADD BUTTON ===== */
+.add-expense button {
+  width: 100%;
+  padding: 12px;
+  background: #6f4e37; /* coffee dark */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-expense button:hover {
+  background: #5a3e2b;
+  transform: scale(1.02);
+}
+
+/* ===== CHART ===== */
+canvas {
+  display: block;
+  margin: 20px auto;
+}

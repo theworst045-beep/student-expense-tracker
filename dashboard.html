@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STUDENT EXPENSE TRACKER</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>STUDENT SAVE</h1>
+    <p>Track your spending and stay on budget </p>
+      <P> future self is watching your spending habits
+    </p>
+  </header>
+
+  <!-- Summary -->
+  <section class="summary">
+    <div class="card">
+      <h3>Total Spent</h3>
+      <p class="amount">₹3,500</p>
+      <span>Out of ₹5,000</span>
+    </div>
+
+    <div class="card">
+      <h3>Remaining</h3>
+      <p class="amount green">₹1,500</p>
+      <span>Current balance</span>
+    </div>
+
+    <div class="card">
+      <h3>Transactions</h3>
+      <p class="amount">5</p>
+      <span>Total count</span>
+    </div>
+
+    <div class="card">
+      <h3>Avg / Day</h3>
+      <p class="amount">₹175</p>
+      <span>Daily average</span>
+    </div>
+  </section>
+
+  <!-- Transactions -->
+  <section class="transactions">
+    <h2>Recent Transactions</h2>
+
+    <ul>
+      <li>🍛 Food · Feb 4, 2026 <span>-₹1,800</span></li>
+      <li>🚕 Travel · Feb 3, 2026 <span>-₹700</span></li>
+      <li>🎬 Entertainment · Feb 2, 2026 <span>-₹500</span></li>
+      <li>🛍️ Shopping · Feb 1, 2026 <span>-₹300</span></li>
+      <li>💡 Utilities · Jan 31, 2026 <span>-₹200</span></li>
+    </ul>
+    <h1>  </h1>
+    <P>☕Today’s coffee skip = tomorrow’s investment </P>
+  </section>
+
+  <!-- Add Expense -->
+  <section class="add-expense">
+    <h2>Add Expense</h2>
+
+    <input type="number" placeholder="Amount (₹)">
+    <select>
+      <option>🍛 Food</option>
+      <option>🚕 Travel</option>
+      <option>🎬 Entertainment</option>
+      <option>🛍️ Shopping</option>
+      <option>💡 Utilities</option>
+    </select>
+
+    <input type="text" placeholder="What did you spend on?">
+    <button>＋ Add Expense</button>
+  </section>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
